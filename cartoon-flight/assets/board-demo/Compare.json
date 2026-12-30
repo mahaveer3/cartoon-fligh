@@ -1,0 +1,55 @@
+{
+  "cast": [
+    "Driver · 054 tailored jacket",
+    "Rider · 107 zipped riding gear",
+    "Bus · 034 service uniform",
+    "Officer · 105 high-vis vest"
+  ],
+  "cuts": [
+    138,
+    180,
+    219
+  ],
+  "ranges": [
+    [
+      0,
+      65,
+      2,
+      0,
+      15,
+      "Track both drivers • paint, traffic and street depth"
+    ],
+    [
+      66,
+      137,
+      2,
+      19,
+      69,
+      "Check face size, chin shadow and seat contact"
+    ],
+    [
+      138,
+      179,
+      2,
+      170,
+      211,
+      "Opposing traffic • compare city density and separation"
+    ],
+    [
+      180,
+      218,
+      2,
+      20,
+      65,
+      "Driver reaction • compare the eyes, uniform and cabin shade"
+    ],
+    [
+      219,
+      299,
+      2,
+      232,
+      277,
+      "Officer silhouette • leg length, vest and contact shadow"
+    ]
+  ]
+}

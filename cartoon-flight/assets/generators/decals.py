@@ -1,0 +1,25 @@
+from PIL import Image,ImageDraw,ImageFont
+im=Image.new('RGB',(4000,1000))
+d=ImageDraw.Draw(im)
+def box(x,y,w,h,c):d.rectangle((x*10,500-(y+h)*10,(x+w)*10,500-y*10),fill=c)
+def txt(x,y,w,h,t,c):
+ a=Image.new('L',(3000,200));ImageDraw.Draw(a).text((0,0),t,255,font=ImageFont.truetype('arialbd.ttf',128))
+ a=a.crop(a.getbbox()).resize((round(w*10),round(h*10)))
+ im.paste(c,(round(x*10),round(500-(y+h)*10)),a)
+gold='#edb741';white='#dedfda';ink='#151c26'
+box(308,31,72,8,gold)
+for y in [30,39.7]:box(308,y,72,.35,gold)
+txt(332,32,41,6,'N A S A',ink)
+txt(337,18,27,6,'66670',white)
+d.polygon([(760,500),(1000,457),(969,500),(1000,543)],gold)
+d.ellipse((875,466,943,534),'#365a96',white,2)
+txt(88, -.8,5.5,1.6,'NASA',white)
+txt(103,0,10,2,'X-15-1',white)
+txt(96,5,17,1.1,'U.S. AIR FORCE',white)
+txt(96,3.2,17,1,'AF SERIAL NO. 56-6670',white)
+box(116,3,11,3,gold);txt(117,3.7,9,1.5,'RESCUE',ink)
+for i,t in enumerate(['CANOPY RELEASE','EMERGENCY','ACCESS PANEL']):txt(116,1.5-i*1.1,11,.6,t,white)
+box(53,-1,8,3,white);txt(53.4,.6,7,1,'BEWARE',ink);txt(53.4,-.6,7,1,'OF BLAST',ink)
+txt(194,1,49,5,'U.S. AIR FORCE',white)
+open('ink.rgb','wb').write(im.tobytes())
+

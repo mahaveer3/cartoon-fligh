@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cartoon Flight"
+  short_description: "Render C++ cartoons, vehicles, cities and flyarounds"
+  default_prompt: "Use $cartoon-flight to create a timed story and all paired stills. Present the frame review and wait for my approval before making a video."

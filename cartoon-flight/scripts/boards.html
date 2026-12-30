@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frame review</title>
+<style>body{margin:auto;max-width:1120px;background:#101822;color:#f3f0de;padding:2vw;font:16px/1.45 system-ui}header,nav,.view{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:25px}button,textarea,input,a{font:inherit;border-radius:6px;padding:6px;border:0}button,a{background:#284451;color:#fff;cursor:pointer}button:hover,a:hover{background:#396379}input[type=range]{flex:1;accent-color:#f2bd60}a{text-decoration:none}section{flex:1;min-width:255px}canvas{max-width:100%;max-height:68vh}textarea{width:94%;height:110px}b,h3{color:#ffcc77}small{color:#b2c6cb}nav{margin:10px 0}#sheets{gap:6px}#sheets a{padding:6px 12px}</style>
+<header><h1 id="title"></h1><b>STILLS ONLY &nbsp; / &nbsp; AWAITING REVIEW</b></header>
+<nav><button id="prev">←</button><input id="scrub" type="range" min="0" value="0"><button id="next">→</button><input id="num" type="number" min="0" value="0" style="width:75px"></nav>
+<div class="view"><section style="flex:2"><canvas id="pair"></canvas></section><section><b id="focusText"></b><h3 id="source"></h3><small id="stats"></small><p id="cast"></p><label for="comment">Changes for this frame</label><textarea id="comment" placeholder="Describe the change or enter a frame range…"></textarea><button id="save">Save notes as text</button><p><small>Use arrow keys to step through frames. Save notes before closing. Compare the staging and light, not the plot.</small></p></section></div>
+<h3>All frames · new on left, reference on right</h3><nav id="sheets"></nav><a href="metrics.csv">Frame measurements</a>
+<script>
+const d=DATA_HERE,el=x=>document.getElementById(x),c=el('pair'),ctx=c.getContext('2d'),slider=el('scrub'),n=el('num'),notes={},img=new Image();let index=0,pg=-1;
+el('title').textContent=d.topic;slider.max=n.max=d.data.length-1;
+function paint(){let w=img.naturalWidth/5,h=img.naturalHeight/5;c.width=w*2;c.height=h*2;ctx.drawImage(img,index%5*w,Math.floor(index%25/5)*h,w,h,0,0,c.width,c.height)}
+function file(i){return 'Sheet-'+String(i+1).padStart(3,'0')+'.jpg'}
+function show(i){index=Math.min(d.data.length-1,Math.max(0,Math.floor(+i||0)));n.value=slider.value=index;
+let r=d.data[index],ref=d.refs[r[2]],k=Math.floor(index/25);
+if(pg!==k){pg=k;img.onload=paint;img.src=file(k)}else if(img.complete)paint();
+el('focusText').textContent=r[4];el('source').textContent=ref.title+' · '+(ref.start+r[3]/30).toFixed(2)+'s';
+el('stats').textContent='Draft / reference   •   Luma '+r[14]+' / '+r[22]+'   •   Edge density '+r[18]+' / '+r[26]+'%';
+el('cast').textContent=d.cast.join(' · ');el('comment').value=notes[index]||''}
+slider.oninput=()=>show(slider.value);n.onchange=()=>show(n.value);el('prev').onclick=()=>show(index-1);el('next').onclick=()=>show(index+1);
+document.onkeydown=e=>{if(['TEXTAREA','INPUT'].includes(e.target.tagName))return;if(e.key==='ArrowLeft')show(index-1);if(e.key==='ArrowRight')show(index+1)};
+el('comment').oninput=e=>notes[index]=e.target.value;
+el('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([d.topic+'\n'+Object.entries(notes).filter(x=>x[1]).map(x=>'Frame '+x[0]+'  '+x[1]).join('\n')]));a.download='Frame notes.txt';a.click()};
+for(let i=0;i<d.data.length;i+=25){let a=document.createElement('a');a.href=file(i/25);a.textContent=i+'–'+Math.min(i+24,d.data.length-1);a.target='_blank';el('sheets').append(a)}show(0)
+</script>

@@ -1,0 +1,41 @@
+#include "mesh.hpp"
+using namespace render;
+struct Section{float x,bottom,top,width,z=0;};
+struct X15:Mesh {
+ void loft(std::initializer_list<Section> list){
+ auto at=[](Section a,int i){float t=i*6.2831853f/48;return V{a.x,(a.top+a.bottom+(a.top-a.bottom)*cosf(t)*(a.z!=0?1-.68f*fabsf(sinf(t)):1))/2,a.z+a.width*sinf(t)};};
+ auto prev=*list.begin();for(auto it=list.begin()+1;it!=list.end();++it){
+ for(int i=0;i<48;i++)quad(at(prev,i),at(*it,i),at(*it,i+1),at(prev,i+1));prev=*it;}
+ for(auto p:{*list.begin(),prev})for(int i=0;i<48;i++)tri({p.x,(p.top+p.bottom)/2,p.z},at(p,i),at(p,i+1));
+ }
+ void plate(std::initializer_list<V> shape,V thick){
+ auto a=shape.begin();int n=shape.size();
+ for(int i=1;i<n-1;i++){tri(a[0],a[i],a[i+1]);tri(a[0]+thick,a[i]+thick,a[i+1]+thick);}
+ for(int i=0;i<n;i++){V b=a[i],c=a[(i+1)%n];quad(b,c,c+thick,b+thick);}
+ }
+ X15(){
+ center={193.5,0,0}; colors[0]={68,77,94}; colors[1]={105,150,177};colors[2]={36,39,48};
+ loft({{0,-1,1,1},{37,-1,1,1},{53,-5,5,5},{76,-9,9,9},{103,-12,13,12},{130,-14,15,14},{190,-15,15,15},{310,-15,15,15},{377,-14,14,13},{387,-12,12,12}});
+ loft({{85,8,11,3},{101,10,17,10},{116,11,18,11},{135,12,17,7},{156,13,15,1}});
+ mat=1;loft({{90,11,12,3},{111,12,18.4,9},{114,12,18.5,9}});mat=0;
+ for(float d:{-1.f,1.f}){
+ loft({{129,-1,1,1,13*d},{134,-5,5,4,13*d},{190,-8,8,9,13*d},{228,-9,9,11,13*d},{300,-9,9,11,13*d},{378,-5,5,9,12*d}});
+ plate({{222,-1,21*d},{262,-1,76.4f*d},{283,-1,76.4f*d},{303,-1,21*d}},{0,2,0});
+ plate({{322,-4,19*d},{366,-10,61.75f*d},{380,-10,61.75f*d},{369,-4,19*d}},{0,1.6,0});
+ }
+ // Wedge fins widen toward the trailing edge.
+ for(float d:{-1.f,1.f}){
+ V a{303,10*d,0},b{326,44.7f*d,0},c{379,44.7f*d,4},e{379,10*d,6},f=c,g=e;
+ f.z=-4;g.z=-6;
+ quad(a,b,c,e);quad(a,g,f,b);quad(c,f,g,e);tri(b,f,c);tri(a,e,g);
+ }
+ mat=2;loft({{386,-10,10,10},{388,-10,10,10}});
+ }
+};
+int main(){
+ X15 m;m.obj("X15.obj");
+ m.draw("side.ppm",{1,0,0},{0,1,0},420,1680,480);
+ m.draw("top.ppm",{1,0,0},{0,0,-1},420,1680,700);
+ m.draw("front.ppm",{0,0,1},{0,1,0},200,1000,600);
+}
+

@@ -1,0 +1,36 @@
+<REAPER_PROJECT 0.1 "7.0" 0
+ SAMPLERATE 48000 0 0
+ MARKER 1 1 "Mach 1" 0 0 1 B
+ MARKER 2 3 "Mach 3" 0 0 1 B
+ MARKER 3 6.7 "Mach 6.7" 0 0 1 B
+ <TRACK
+  NAME Voice
+  <ITEM
+   POSITION 0
+   LENGTH 10
+   <SOURCE WAVE
+    FILE "Voice.wav"
+   >
+  >
+ >
+ <TRACK
+  NAME Hits
+  <ITEM
+   POSITION 0
+   LENGTH 10
+   <SOURCE WAVE
+    FILE "Hits.wav"
+   >
+  >
+ >
+ <TRACK
+  NAME Air
+  <ITEM
+   POSITION 0
+   LENGTH 10
+   <SOURCE WAVE
+    FILE "Air.wav"
+   >
+  >
+ >
+>

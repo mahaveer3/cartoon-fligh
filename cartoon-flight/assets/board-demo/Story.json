@@ -1,0 +1,177 @@
+{
+  "schema_version": 3,
+  "topic": "The double take",
+  "frames": 300,
+  "fps": 30.0,
+  "word_target": 26,
+  "benchmark": "Take 11",
+  "visual_quality": {
+    "subject": {
+      "silhouette": "Round expressive faces, pink bike helmet and navy bus cap",
+      "gaze": "Eyes turn toward the adjacent lane before heads",
+      "pose": "Hands reach and shoulders rise on contact",
+      "expression": "Curiosity to panic to deadpan"
+    },
+    "composition": {
+      "framing": "Pair riders above the roadster hood",
+      "focus": "Crisp dark ink on pale faces",
+      "edges": "Separate teal bike from red car",
+      "readability": "Read the officer against blue windshield"
+    },
+    "environment": {
+      "near_detail": "Broken lane lines, granular asphalt and tire shadows",
+      "mid_detail": "Roadster, scooter, bus and crossing",
+      "horizon": "Brick fronts, roof tanks and blue towers",
+      "parallax": "Lamp posts pass faster than windows",
+      "variation": "Alternate glazed bays with stone reveals"
+    },
+    "materials": {
+      "texture": "Chrome, tinted glass and red lacquer",
+      "scale": "Tire ribs against brushed hubs",
+      "roughness": "Matte jackets beside polished rails",
+      "reflection": "Windshield picks up passing blocks"
+    },
+    "lighting": {
+      "key": "Sun across the lane from upper left",
+      "fill": "Blue ambient in seats",
+      "cast_shadow": "Mirror arms cast onto side panels",
+      "contact_shadow": "Occlusion under tires and lap",
+      "highlight": "Moving sky glints on the body"
+    },
+    "motion": {
+      "camera_easing": "Track parallel then pull wide on pass",
+      "inertia": "Ballistic hop then damped seat rebound",
+      "interaction": "Bumper carries officer on brake",
+      "secondary_motion": "Helmet and ponytail trail movement",
+      "continuity": "Stay on the same two lanes"
+    },
+    "finish": {
+      "color": "Warm walls over cooler recesses",
+      "atmosphere": "Reduce contrast down the avenue",
+      "blur": "Hold features sharp during jump",
+      "captions": "Short white phrases below faces"
+    },
+    "art_direction": {
+      "cast_and_wardrobe": "Driver \u00b7 054 tailored jacket / Rider \u00b7 107 zipped riding gear / Bus \u00b7 034 service uniform / Officer \u00b7 105 high-vis vest",
+      "body_shading": "Soft chin occlusion, dark seam side, bus roof shade and contact on seats",
+      "sharpness": "Keep brow gaps, helmet arc and thin uniform stripes distinct at phone size",
+      "grade": "Warm painted facades against navy shadow, protect badge and chrome",
+      "realism": "Track hands, shared seat movement, opposing wheel positions and front contact. Exaggerate the hop.",
+      "density": "Foreground hardware, moving painted lines, varied facades and receding towers",
+      "camera_travel": "Move down and across to the bike, arc during lift, cross above vehicles, follow bus and push to officer",
+      "reference_targets": "02 Spike Effect, matched by shot function with street and cabin sections"
+    }
+  },
+  "shots": [
+    {
+      "beat": "Parallel",
+      "direction": "Driver glances across to rider.",
+      "words": "He spotted a woman on a bike.",
+      "caption": "He spotted a woman on a bike.",
+      "weight": 2.2,
+      "action": "Driver glances across to rider.",
+      "camera": "Track both fronts.",
+      "foreground": "Hood",
+      "middle": "Rider",
+      "distance": "Apartment blocks",
+      "materials": "Scarlet paint",
+      "light": "Sun on hood",
+      "contact": "Tires roll",
+      "sound": "Engine",
+      "test": "Both faces clear",
+      "visual_quality": {
+        "subject": {
+          "gaze": "Across to rider"
+        }
+      }
+    },
+    {
+      "beat": "Hop",
+      "direction": "Rider arcs into the open car.",
+      "words": "One bump, and she landed in his lap.",
+      "caption": "One bump, and she landed in his lap.",
+      "weight": 2.4,
+      "action": "Rider arcs into the open car.",
+      "camera": "Follow her up and down.",
+      "foreground": "Yellow bump",
+      "middle": "Open cabin",
+      "distance": "Trees",
+      "materials": "Chrome bars",
+      "light": "Hair rim",
+      "contact": "Seat sinks",
+      "sound": "Boing",
+      "test": "Two heads above one seat",
+      "visual_quality": {
+        "subject": {
+          "gaze": "Up toward helmet"
+        }
+      }
+    },
+    {
+      "beat": "Pass",
+      "direction": "Bus passes in the opposite lane.",
+      "words": "An oncoming bus driver",
+      "caption": "An oncoming bus driver",
+      "weight": 1.4,
+      "action": "Bus passes in the opposite lane.",
+      "camera": "Look down the center line.",
+      "foreground": "Car trunk",
+      "middle": "Bus windshield",
+      "distance": "Avenue",
+      "materials": "Glass",
+      "light": "Roof highlight",
+      "contact": "Wheels aligned",
+      "sound": "Diesel",
+      "test": "Opposite headings visible",
+      "visual_quality": {
+        "subject": {
+          "gaze": "Across lanes"
+        }
+      }
+    },
+    {
+      "beat": "Distraction",
+      "direction": "Bus driver looks away.",
+      "words": "saw the whole thing.",
+      "caption": "saw the whole thing.",
+      "weight": 1.3,
+      "action": "Bus driver looks away.",
+      "camera": "Push through windshield.",
+      "foreground": "Mirror",
+      "middle": "Cap",
+      "distance": "Rear seats",
+      "materials": "Navy cloth",
+      "light": "Cool sky",
+      "contact": "Hands on wheel",
+      "sound": "Horn",
+      "test": "Gaze stays aside",
+      "visual_quality": {
+        "subject": {
+          "gaze": "Look at passing car"
+        }
+      }
+    },
+    {
+      "beat": "Contact",
+      "direction": "Officer catches on the bus front.",
+      "words": "He missed the whistle. Not the cop.",
+      "caption": "He missed the whistle. Not the cop.",
+      "weight": 2.7,
+      "action": "Officer catches on the bus front.",
+      "camera": "Follow braking bus and settle.",
+      "foreground": "Crossing",
+      "middle": "Officer",
+      "distance": "Storefronts",
+      "materials": "Reflective vest",
+      "light": "Foot shadow",
+      "contact": "Bumper nudges officer upward",
+      "sound": "Brakes and thump",
+      "test": "Officer remains visible",
+      "visual_quality": {
+        "subject": {
+          "gaze": "Back to officer"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+[
+  {
+    "no": 1,
+    "id": "DQr2hAThkjk",
+    "title": "Why These Men Can't Go Outside For a Month",
+    "file": "01.mp4",
+    "start": 18,
+    "frames": 119,
+    "note": "Stack two rooms vertically. The round hatch becomes the axis of a pullback, a drop and a new frontal composition. Keep the orange hoodie visible through the scale change.",
+    "samples": 64,
+    "median": {
+      "luma": 118.65,
+      "contrast": 51.79,
+      "saturation": 117.56,
+      "sharpness": 2414.21,
+      "edge_pct": 14.47,
+      "R": 128.05,
+      "G": 117.2,
+      "B": 131.78
+    }
+  },
+  {
+    "no": 2,
+    "id": "fRiuArwaa5E",
+    "title": "The Spike Effect",
+    "file": "02.mp4",
+    "start": 0,
+    "frames": 300,
+    "note": "Move from the worker at the car to the steering wheel. The bright point grows against a dark dashboard. Hold this detail long enough to understand the danger before returning to a face.",
+    "samples": 61,
+    "median": {
+      "luma": 126.03,
+      "contrast": 56.9,
+      "saturation": 84.55,
+      "sharpness": 2966.48,
+      "edge_pct": 15.42,
+      "R": 120.32,
+      "G": 128.53,
+      "B": 123.99
+    }
+  },
+  {
+    "no": 3,
+    "id": "uvpU0esVoKc",
+    "title": "The Strangest Tree of World War I",
+    "file": "03.mp4",
+    "start": 48,
+    "frames": 120,
+    "note": "Start with the tree silhouette, move close to the bark, separate the trunk into layers, then expose the underground space. The vertical trunk stays a visual ruler throughout.",
+    "samples": 67,
+    "median": {
+      "luma": 139.15,
+      "contrast": 62.68,
+      "saturation": 91.37,
+      "sharpness": 2451.99,
+      "edge_pct": 13.83,
+      "R": 155.61,
+      "G": 133.85,
+      "B": 141.12
+    }
+  },
+  {
+    "no": 4,
+    "id": "NpRAk-5VKlo",
+    "title": "Why Astronauts Can't Flush in Space",
+    "file": "04.mp4",
+    "start": 38,
+    "frames": 120,
+    "note": "Trace a pipe to the round outlet, re-establish the hull, then follow the expelled droplet into a close view. The tiny particle becomes large only after its location is clear.",
+    "samples": 62,
+    "median": {
+      "luma": 66.69,
+      "contrast": 60.34,
+      "saturation": 121.19,
+      "sharpness": 2691.83,
+      "edge_pct": 11.21,
+      "R": 62.83,
+      "G": 64.28,
+      "B": 81.41
+    }
+  },
+  {
+    "no": 5,
+    "id": "7dGWuCeZ8Ic",
+    "title": "The Prisoner Who Tunneled Into a Bank",
+    "file": "05.mp4",
+    "start": 0,
+    "frames": 120,
+    "note": "The raised shovel, fresh hole, side section and vault make a complete chain. Pull back far enough to show the street above the tunnel before moving sideways to its destination.",
+    "samples": 56,
+    "median": {
+      "luma": 121.77,
+      "contrast": 54.64,
+      "saturation": 77.01,
+      "sharpness": 3043.29,
+      "edge_pct": 15.48,
+      "R": 127.81,
+      "G": 119.77,
+      "B": 127.48
+    }
+  },
+  {
+    "no": 6,
+    "id": "R-mWVMM-LAs",
+    "title": "Why Samurai Feared The Flying Thunder",
+    "file": "06.mp4",
+    "start": 0,
+    "frames": 120,
+    "note": "A lamp, campfire, moon and lit tent divide a dark landscape into readable pools. Give each group a local light and keep distant figures smaller and cooler.",
+    "samples": 60,
+    "median": {
+      "luma": 81.89,
+      "contrast": 43.32,
+      "saturation": 92.44,
+      "sharpness": 2189.46,
+      "edge_pct": 9.25,
+      "R": 85.7,
+      "G": 78.27,
+      "B": 86.63
+    }
+  },
+  {
+    "no": 7,
+    "id": "aD73kaL_PtY",
+    "title": "The Instinct That Makes You Crash",
+    "file": "07.mp4",
+    "start": 44,
+    "frames": 120,
+    "note": "Cut from the windshield to trailing tail lights, widen into fog, then return inside. Keep the road axis consistent so the illuminated target becomes the viewer\u2019s fixation too.",
+    "samples": 60,
+    "median": {
+      "luma": 119.57,
+      "contrast": 49.68,
+      "saturation": 70.19,
+      "sharpness": 1676.22,
+      "edge_pct": 10.7,
+      "R": 122.91,
+      "G": 122.03,
+      "B": 105.18
+    }
+  },
+  {
+    "no": 8,
+    "id": "TRUkQ1wbV2E",
+    "title": "How Mine Salting Worked",
+    "file": "08.mp4",
+    "start": 26,
+    "frames": 120,
+    "note": "Follow the inspection from wall to pan to a tiny glint. Fill the frame with the gold surface before revealing the buyer. A small material change earns a whole shot.",
+    "samples": 62,
+    "median": {
+      "luma": 107.14,
+      "contrast": 49.43,
+      "saturation": 143.72,
+      "sharpness": 2336.37,
+      "edge_pct": 13.69,
+      "R": 138.58,
+      "G": 98.72,
+      "B": 65.88
+    }
+  },
+  {
+    "no": 9,
+    "id": "i4hYq1oSXTg",
+    "title": "How One Cart Stopped an Entire Army",
+    "file": "09.mp4",
+    "start": 44,
+    "frames": 120,
+    "note": "Show a mass of shields from above, return to the operators, then line up the camera with the cart. Repeated shafts become converging lines pointing at the ignition.",
+    "samples": 67,
+    "median": {
+      "luma": 117.8,
+      "contrast": 50.05,
+      "saturation": 95.8,
+      "sharpness": 2948.48,
+      "edge_pct": 17.64,
+      "R": 115.69,
+      "G": 117.61,
+      "B": 111.0
+    }
+  },
+  {
+    "no": 10,
+    "id": "e9NoHjAXYIY",
+    "title": "Why Drivers Started Filming The Road",
+    "file": "10.mp4",
+    "start": 48,
+    "frames": 120,
+    "note": "The windscreen, rear-view angle, confronted driver and recording put different witnesses to the same event on screen. Preserve the red car as the identifier across changes of viewpoint.",
+    "samples": 63,
+    "median": {
+      "luma": 120.32,
+      "contrast": 55.27,
+      "saturation": 115.34,
+      "sharpness": 2587.47,
+      "edge_pct": 13.12,
+      "R": 101.51,
+      "G": 108.21,
+      "B": 144.06
+    }
+  },
+  {
+    "no": 11,
+    "id": "QlDPMzGmYac",
+    "title": "This Shape Saved Roller Coasters",
+    "file": "11.mp4",
+    "start": 16,
+    "frames": 120,
+    "note": "With the sky dark, bright moving traces redraw the loop. Alternate the full silhouette with the builders so viewers can compare the original circle with the tall replacement.",
+    "samples": 64,
+    "median": {
+      "luma": 114.86,
+      "contrast": 43.36,
+      "saturation": 135.43,
+      "sharpness": 2830.12,
+      "edge_pct": 13.3,
+      "R": 86.91,
+      "G": 123.07,
+      "B": 147.95
+    }
+  },
+  {
+    "no": 12,
+    "id": "HxqtHI62otM",
+    "title": "The Pink Prison Cell Experiment",
+    "file": "12.mp4",
+    "start": 16,
+    "frames": 120,
+    "note": "Use blue walls as the neutral state. Isolate the stopwatch, dissolve back to the corridor, then let pink fill the entire frame. Keep the tile grid for scale.",
+    "samples": 66,
+    "median": {
+      "luma": 133.19,
+      "contrast": 51.35,
+      "saturation": 92.07,
+      "sharpness": 2385.46,
+      "edge_pct": 11.25,
+      "R": 136.43,
+      "G": 126.36,
+      "B": 150.65
+    }
+  },
+  {
+    "no": 13,
+    "id": "7xS87iActkU",
+    "title": "Why Perfect Railroads Don't Work",
+    "file": "13.mp4",
+    "start": 38,
+    "frames": 120,
+    "note": "Track the colored test rails against sleepers, return to the workers, then repeat the perspective on the real track. Parallel edges make a tiny gap or buckle visible.",
+    "samples": 66,
+    "median": {
+      "luma": 125.96,
+      "contrast": 48.88,
+      "saturation": 129.5,
+      "sharpness": 2101.65,
+      "edge_pct": 13.52,
+      "R": 147.1,
+      "G": 118.62,
+      "B": 129.0
+    }
+  },
+  {
+    "no": 14,
+    "id": "Mz72MuPgnGY",
+    "title": "Why Sailors Carried Storm Oil",
+    "file": "14.mp4",
+    "start": 44,
+    "frames": 120,
+    "note": "A warm kitchen isolates a bowl of oil. Move overhead and fill the frame with its ripples before returning to a cold blue sea. The surface pattern connects the two scales.",
+    "samples": 65,
+    "median": {
+      "luma": 100.08,
+      "contrast": 61.35,
+      "saturation": 145.59,
+      "sharpness": 2576.4,
+      "edge_pct": 12.49,
+      "R": 108.23,
+      "G": 90.87,
+      "B": 131.96
+    }
+  },
+  {
+    "no": 15,
+    "id": "5WMQhPObNqQ",
+    "title": "How a Mirror Rigged a Horse Race",
+    "file": "15.mp4",
+    "start": 16,
+    "frames": 120,
+    "note": "Show the observer and mirror together, turn the image into a circular optical view, then return to the betting room. Restrict the view only after showing what creates it.",
+    "samples": 65,
+    "median": {
+      "luma": 130.16,
+      "contrast": 53.45,
+      "saturation": 97.62,
+      "sharpness": 3050.34,
+      "edge_pct": 16.26,
+      "R": 125.68,
+      "G": 126.21,
+      "B": 125.26
+    }
+  },
+  {
+    "no": 16,
+    "id": "ZDy3xXA2iHk",
+    "title": "The Town Built Around a Button",
+    "file": "16.mp4",
+    "start": 0,
+    "frames": 120,
+    "note": "Start near the button, widen to the plaza, rise to show the town plan and return to the guards. Repeat the button\u2019s circle at three scales so the geography explains the premise.",
+    "samples": 66,
+    "median": {
+      "luma": 131.66,
+      "contrast": 42.63,
+      "saturation": 115.03,
+      "sharpness": 2429.87,
+      "edge_pct": 13.02,
+      "R": 125.46,
+      "G": 140.09,
+      "B": 142.2
+    }
+  },
+  {
+    "no": 17,
+    "id": "LC8hYwUZ-kU",
+    "title": "Why the Second Draw Always Wins",
+    "file": "17.mp4",
+    "start": 0,
+    "frames": 120,
+    "note": "The bullet moves into the foreground while the second duelist stays far down the street. Use the empty middle distance to make the gap and the delay perceptible.",
+    "samples": 57,
+    "median": {
+      "luma": 116.39,
+      "contrast": 52.0,
+      "saturation": 119.6,
+      "sharpness": 2075.23,
+      "edge_pct": 11.79,
+      "R": 126.08,
+      "G": 108.61,
+      "B": 113.4
+    }
+  },
+  {
+    "no": 18,
+    "id": "GM9UKnZ6JFw",
+    "title": "What the Grave Bell Really Meant",
+    "file": "18.mp4",
+    "start": 4,
+    "frames": 120,
+    "note": "Frame bell, line and coffin together in a section, then move in toward the hand. Keep the line straight so the viewer can follow the force from bottom to top.",
+    "samples": 60,
+    "median": {
+      "luma": 108.64,
+      "contrast": 51.71,
+      "saturation": 130.35,
+      "sharpness": 2354.66,
+      "edge_pct": 12.24,
+      "R": 124.92,
+      "G": 99.94,
+      "B": 127.05
+    }
+  },
+  {
+    "no": 19,
+    "id": "VKsamN3Fk4U",
+    "title": "Why Cashiers Keep Winning The Lottery",
+    "file": "19.mp4",
+    "start": 34,
+    "frames": 120,
+    "note": "Leave the yellow winners\u2019 wall, paired seats and lamps relatively stable. Add people behind the seated winner in stages. The growing crowd changes the meaning of a single composition.",
+    "samples": 58,
+    "median": {
+      "luma": 138.15,
+      "contrast": 54.24,
+      "saturation": 117.58,
+      "sharpness": 2518.43,
+      "edge_pct": 12.99,
+      "R": 149.86,
+      "G": 134.0,
+      "B": 139.82
+    }
+  },
+  {
+    "no": 20,
+    "id": "DEe0iKH4KIw",
+    "title": "He Could Spot Winning Tickets Just by Looking",
+    "file": "20.mp4",
+    "start": 32,
+    "frames": 120,
+    "note": "Treat a ticket like a landscape. Frame the grids square-on, add color to selected cells, push in and introduce a pencil. Highlight in stages so the viewer can test the pattern.",
+    "samples": 64,
+    "median": {
+      "luma": 120.94,
+      "contrast": 60.83,
+      "saturation": 124.16,
+      "sharpness": 3812.18,
+      "edge_pct": 15.6,
+      "R": 137.41,
+      "G": 112.91,
+      "B": 101.16
+    }
+  },
+  {
+    "no": 21,
+    "id": "nzbkkEZFM8g",
+    "title": "The Burglar Who Only Moved Furniture",
+    "file": "21.mp4",
+    "start": 36,
+    "frames": 120,
+    "note": "Repeat the same red sofa in moonlight and daylight. Move down to a foot of the sofa, then widen and tilt to show its position in the room. A familiar prop makes the difference legible.",
+    "samples": 59,
+    "median": {
+      "luma": 155.04,
+      "contrast": 55.96,
+      "saturation": 97.84,
+      "sharpness": 2762.39,
+      "edge_pct": 12.86,
+      "R": 168.89,
+      "G": 146.93,
+      "B": 157.09
+    }
+  },
+  {
+    "no": 22,
+    "id": "0m6G8pDtzNs",
+    "title": "The Job Nobody Wants in Japan",
+    "file": "22.mp4",
+    "start": 34,
+    "frames": 120,
+    "note": "The worker looks tiny under the office clock. Pull outside to a building of blue windows with a single warm one, then return inside. The window gives isolation a measurable scale.",
+    "samples": 61,
+    "median": {
+      "luma": 147.09,
+      "contrast": 49.45,
+      "saturation": 97.83,
+      "sharpness": 2549.74,
+      "edge_pct": 10.78,
+      "R": 139.92,
+      "G": 154.16,
+      "B": 156.04
+    }
+  },
+  {
+    "no": 23,
+    "id": "VS1Z_Q-Klt8",
+    "title": "The Ancient Jar That Warned an Empire",
+    "file": "23.mp4",
+    "start": 50,
+    "frames": 120,
+    "note": "Use an axial overhead view of the pendulum, move beside its linkage, then isolate the dragon\u2019s mouth and falling ball. Gold against gray connects inside and outside.",
+    "samples": 65,
+    "median": {
+      "luma": 111.23,
+      "contrast": 44.58,
+      "saturation": 101.73,
+      "sharpness": 1927.69,
+      "edge_pct": 16.58,
+      "R": 131.32,
+      "G": 105.17,
+      "B": 106.54
+    }
+  },
+  {
+    "no": 24,
+    "id": "lnYLIWP2l-I",
+    "title": "Levels of Pirate Cannonballs",
+    "file": "24.mp4",
+    "start": 16,
+    "frames": 120,
+    "note": "Let cannon smoke fill the image before showing the brick furnace. Compose down the hot tunnel and later along the barrel. Similar vanishing points tie preparation to use.",
+    "samples": 64,
+    "median": {
+      "luma": 133.47,
+      "contrast": 46.42,
+      "saturation": 118.41,
+      "sharpness": 1815.59,
+      "edge_pct": 12.31,
+      "R": 143.66,
+      "G": 129.44,
+      "B": 121.8
+    }
+  },
+  {
+    "no": 25,
+    "id": "jpFJ8Z_F-qU",
+    "title": "This Knight Found the Ultimate Loophole",
+    "file": "25.mp4",
+    "start": 6,
+    "frames": 120,
+    "note": "Turn a list of options into a tower of illustrated compartments. Show one compartment clearly before revealing the full height, then restore the original booth for the transaction.",
+    "samples": 41,
+    "median": {
+      "luma": 150.01,
+      "contrast": 49.09,
+      "saturation": 112.05,
+      "sharpness": 2705.48,
+      "edge_pct": 17.91,
+      "R": 164.9,
+      "G": 143.78,
+      "B": 132.91
+    }
+  },
+  {
+    "no": 26,
+    "id": "PLe2Gu3FDuA",
+    "title": "An Unstoppable Spear vs an Unbreakable Shield",
+    "file": "26.mp4",
+    "start": 14,
+    "frames": 120,
+    "note": "Keep two opponents on opposite sides of a centered road as the sky changes from day to night. The nearly fixed standoff makes elapsed time the main action.",
+    "samples": 45,
+    "median": {
+      "luma": 144.76,
+      "contrast": 44.55,
+      "saturation": 96.29,
+      "sharpness": 1644.88,
+      "edge_pct": 12.68,
+      "R": 147.37,
+      "G": 145.65,
+      "B": 152.1
+    }
+  },
+  {
+    "no": 27,
+    "id": "PL-Yro2meY4",
+    "title": "Your Brain's Secret Idea Zone",
+    "file": "27.mp4",
+    "start": 12,
+    "frames": 120,
+    "note": "Replace the opaque seated figure with a translucent one, expose the brain, then move the same figure down a labeled sleep diagram. Preserve pose and blue clothing between modes.",
+    "samples": 40,
+    "median": {
+      "luma": 58.74,
+      "contrast": 50.71,
+      "saturation": 114.4,
+      "sharpness": 1098.54,
+      "edge_pct": 6.53,
+      "R": 66.08,
+      "G": 56.1,
+      "B": 52.69
+    }
+  },
+  {
+    "no": 28,
+    "id": "hdhggSABEws",
+    "title": "The Scientist's Insane Time Test",
+    "file": "28.mp4",
+    "start": 0,
+    "frames": 120,
+    "note": "The platform and tower tip across the picture while the falling figure stays legible. Leave the loose red helmet moving separately to give the rotation a second reference.",
+    "samples": 40,
+    "median": {
+      "luma": 139.8,
+      "contrast": 53.4,
+      "saturation": 115.54,
+      "sharpness": 2927.8,
+      "edge_pct": 12.89,
+      "R": 157.35,
+      "G": 132.09,
+      "B": 137.2
+    }
+  },
+  {
+    "no": 29,
+    "id": "eQR3pgMiUF0",
+    "title": "The Window That Breaks Japan's Gambling Law",
+    "file": "29.mp4",
+    "start": 24,
+    "frames": 120,
+    "note": "Look through the shop door into the blue alley. Follow the customer toward the small amber window. Light and repeated architecture identify the destination before the closer view.",
+    "samples": 46,
+    "median": {
+      "luma": 84.91,
+      "contrast": 52.77,
+      "saturation": 117.66,
+      "sharpness": 1764.88,
+      "edge_pct": 12.74,
+      "R": 97.41,
+      "G": 80.22,
+      "B": 92.2
+    }
+  }
+]
